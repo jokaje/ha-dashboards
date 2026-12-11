@@ -7,10 +7,15 @@ A curated collection of custom Home Assistant Lovelace dashboards and cards — 
 | Dashboard | Target Device | Description |
 | --- | --- | --- |
 | [Kitchen Satellite](./kitchen-satellite/) | Kitchen tablet / Kiosk Satellite | Fullscreen dark-mode kitchen display with clock, date, weather, live voice-timer countdown, Assist status orb, and quick shopping list link. |
+| [Entrance Tablet](./entrance-tablet/) | Hallway / entrance wall tablet | Fullscreen entrance dashboard with door/window alert status, weather, today's appointment & reminder, presence pills, and quick leave-home actions. |
 
 ### Preview: Kitchen Satellite
 
 ![Kitchen Satellite Idle View](./kitchen-satellite/screenshots/idle-tablet.png)
+
+### Preview: Entrance Tablet
+
+![Entrance Tablet All Closed](./entrance-tablet/screenshots/all-closed.png)
 
 ## General Requirements
 

@@ -1,0 +1,51 @@
+title: Eingang
+views:
+  - title: Eingang
+    path: start
+    type: panel
+    icon: mdi:door-open
+    cards:
+      - type: custom:entrance-tablet-card
+        room_name: Eingang
+        subtitle: Zuhause
+        weather_entity: weather.home
+        doors_windows:
+          - entity: binary_sensor.front_door
+            name: Haustür
+          - entity: binary_sensor.patio_door
+            name: Terrassentür
+          - entity: binary_sensor.kitchen_window
+            name: Küchenfenster
+          - entity: binary_sensor.bathroom_window
+            name: Badfenster
+        persons:
+          - entity: person.alex
+            name: Alex
+          - entity: person.sam
+            name: Sam
+        calendar_entity: calendar.family
+        reminder_entity: sensor.next_waste_collection
+        reminder_label: Müll
+        hallway_light_entity: light.hallway
+        hallway_light_label: Flurlicht
+        leave_service: scene.turn_on
+        leave_entity: scene.leave_home
+        leave_label: Alles aus
+        camera_path: /entrance-tablet/camera
+        camera_label: Haustür
+        locale: de-DE
+
+  - title: Haustür
+    path: camera
+    subview: true
+    back_path: /entrance-tablet/start
+    type: sections
+    max_columns: 1
+    sections:
+      - type: grid
+        cards:
+          - type: picture-entity
+            entity: camera.front_door
+            camera_view: live
+            show_state: false
+            show_name: false
