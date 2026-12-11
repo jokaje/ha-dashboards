@@ -1,0 +1,38 @@
+title: Kitchen
+views:
+  - title: Kitchen
+    path: start
+    type: panel
+    icon: mdi:countertop-outline
+    cards:
+      - type: custom:kitchen-satellite-card
+        room_name: Küche
+        assistant_name: Assist
+        weather_entity: weather.home
+        timers_count_entity: sensor.kitchen_satellite_timers
+        next_timer_entity: sensor.kitchen_satellite_next_timer
+        assist_entity: assist_satellite.kitchen_satellite
+        shopping_list_path: /kitchen-satellite/shopping
+        shopping_list_label: Einkaufsliste
+        locale: de-DE
+        hints:
+          - wake_word: Hey Jarvis
+            label: fürs Fragen
+          - wake_word: OK Computer
+            label: fürs Haus
+
+  - title: Einkaufsliste
+    path: shopping
+    subview: true
+    back_path: /kitchen-satellite/start
+    type: sections
+    max_columns: 1
+    sections:
+      - type: grid
+        cards:
+          - type: todo-list
+            entity: todo.shopping_list
+            hide_completed: true
+            grid_options:
+              columns: full
+              rows: auto
