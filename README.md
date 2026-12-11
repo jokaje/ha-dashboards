@@ -8,6 +8,10 @@ A curated collection of custom Home Assistant Lovelace dashboards and cards — 
 | --- | --- | --- |
 | [Kitchen Satellite](./kitchen-satellite/) | Kitchen tablet / Kiosk Satellite | Fullscreen dark-mode kitchen display with clock, date, weather, live voice-timer countdown, Assist status orb, and quick shopping list link. |
 
+### Preview: Kitchen Satellite
+
+![Kitchen Satellite Idle View](./kitchen-satellite/screenshots/idle-tablet.png)
+
 ## General Requirements
 
 - Home Assistant (2024.x or newer recommended)

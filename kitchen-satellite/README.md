@@ -4,6 +4,14 @@ A clean, fullscreen Home Assistant Lovelace card designed for kitchen tablets an
 
 Zero external dependencies — just a single vanilla Web Component (`.js`) with inline SVG icons and responsive CSS.
 
+## Screenshots
+
+### Idle View (Clock & Weather)
+![Kitchen Satellite Idle View](./screenshots/idle-tablet.png)
+
+### Active Timer Mode
+![Kitchen Satellite Timer Mode](./screenshots/timer-tablet.png)
+
 ## Features
 
 - **Glanceable Clock & Date:** Large tabular-numeral clock with localized date formatting.
